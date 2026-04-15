@@ -1,0 +1,86 @@
+:root{
+  --primary:#2563eb;
+  --dark:#0f172a;
+  --surface:#ffffff;
+  --muted:#64748b;
+  --success:#10b981;
+  --danger:#ef4444;
+  --warning:#f59e0b;
+  --ring:rgba(37,99,235,.18);
+}
+
+body.bg-light{
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(37,99,235,.10), transparent 60%),
+              radial-gradient(900px 500px at 90% 0%, rgba(245,158,11,.10), transparent 55%),
+              #f8fafc !important;
+}
+
+.navbar{
+  background: linear-gradient(135deg, var(--dark), #1f2937);
+  box-shadow: 0 10px 30px rgba(2,6,23,.25);
+}
+
+.btn-modern{
+  border-radius: 12px;
+  font-weight: 600;
+  letter-spacing: .2px;
+}
+
+.card{
+  border-radius: 16px;
+}
+
+.stat-card{
+  position: relative;
+  overflow: hidden;
+}
+.stat-card::after{
+  content:"";
+  position:absolute;
+  inset:-40% -30%;
+  background: radial-gradient(circle, rgba(255,255,255,.28), transparent 55%);
+  transform: rotate(10deg);
+}
+.card-stat{
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.card-stat:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(2,6,23,.12) !important;
+}
+
+.table thead th{
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.table th, .table td{
+  vertical-align: middle;
+}
+.table tbody tr{
+  transition: background-color .12s ease;
+}
+.table tbody tr:hover{
+  background-color: rgba(2,6,23,.03);
+}
+.table thead.table-dark{
+  --bs-table-bg: #0b1220;
+}
+
+.form-control:focus, .form-select:focus{
+  box-shadow: 0 0 0 .25rem var(--ring) !important;
+  border-color: rgba(37,99,235,.35) !important;
+}
+
+.badge{
+  border-radius: 999px;
+  padding: .5rem .75rem;
+}
+
+.toast{
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(2,6,23,.28);
+}
+
+/* helpers */
+.text-muted{ color: var(--muted) !important; }
